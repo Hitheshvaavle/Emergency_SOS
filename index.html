@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Emergency SOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="brand">✚ Emergency SOS</div>
+        <nav><a href="#home">Home</a><a href="#contacts">Contacts</a><a href="#history">History</a><a
+                href="#tips">Safety Tips</a></nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div><small>PERSONAL SAFETY SYSTEM</small>
+                <h1>Your safety,<br><span>one tap away.</span></h1>
+                <p>Record an SOS alert and get your location. If you need urgent help, call emergency services directly.
+                </p><a class="call" href="tel:112">☎ Call Emergency Number 112</a>
+            </div>
+            <div class="sos-card"><button id="sos">SOS</button>
+                <h2>Emergency Alert</h2>
+                <p>Tap SOS to prepare an alert with your current location.</p>
+                <div id="status">Location not requested</div>
+            </div>
+        </section>
+        <section class="section" id="contacts"><small>QUICK ACCESS</small>
+            <h2>Emergency Contacts</h2>
+            <div class="form"><input id="name" placeholder="Contact name"><input id="phone" type="tel"
+                    placeholder="Phone number"><button id="add">Add Contact</button></div>
+            <div id="contactsList"></div>
+            <p class="muted">Contacts are saved in this browser on this device only.</p>
+        </section>
+        <section class="section" id="history">
+            <div class="heading">
+                <div><small>RECENT ACTIVITY</small>
+                    <h2>Alert History</h2>
+                </div><button class="secondary" id="clear">Clear History</button>
+            </div>
+            <div id="historyList"></div>
+        </section>
+        <section class="section tips" id="tips"><small>STAY PREPARED</small>
+            <h2>Safety Tips</h2>
+            <div class="cards">
+                <article><b>01</b>
+                    <h3>Stay aware</h3>
+                    <p>Pay attention to your surroundings, especially in unfamiliar places.</p>
+                </article>
+                <article><b>02</b>
+                    <h3>Keep your phone ready</h3>
+                    <p>Keep your phone charged and emergency numbers easy to access.</p>
+                </article>
+                <article><b>03</b>
+                    <h3>Share your plans</h3>
+                    <p>Tell someone you trust where you are going when traveling alone.</p>
+                </article>
+            </div>
+        </section>
+        <div class="notice">Student project prototype. SOS alerts are saved on this device and are not automatically
+            sent to emergency services or contacts. In a real emergency, call 112.</div>
+    </main>
+    <footer>Emergency SOS · Student Safety Project</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
